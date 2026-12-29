@@ -1,0 +1,38 @@
+assets:
+  scripts:
+    folder: scripts/_config0_configs/_bin
+  env_vars:
+    folder: env_vars/_config0_configs/_vars
+  execgroups:
+    - name: rds
+      folder: terraform/rds
+      app_name: terraform
+  workflows:
+    - name: callback_delete
+      folder: workflows/_config0_configs
+    - name: debug
+      folder: workflows/_config0_configs
+    - name: delete_resource
+      folder: workflows/_config0_configs
+    - name: delete_resources_by_ids
+      folder: workflows/_config0_configs
+    - name: delete_resources_by_time
+      folder: workflows/_config0_configs
+    - name: delete_schedules
+      folder: workflows/_config0_configs
+    - name: empty_stack
+      folder: workflows/_config0_configs
+    - name: get_contents_host_file
+      folder: workflows/_config0_configs
+    - name: network_vars_set
+      folder: workflows/_config0_configs
+    - name: new_ssh_key
+      folder: workflows/_config0_configs
+    - name: output_resource_to_ui
+      folder: workflows/_config0_configs
+    - name: publish_resource
+      folder: workflows/_config0_configs
+    - name: publish_worker
+      folder: workflows/_config0_configs
+    - name: wrapper_pipeline_metadata
+      folder: workflows/_config0_configs
